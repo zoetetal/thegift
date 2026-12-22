@@ -1,0 +1,7 @@
+{
+  "_comment": "Claude in the desktop app or claude.ai: no prompt keyword; thinking is a toggle.",
+  "subscription": "Claude subscription",
+  "cost_unit": "tokens",
+  "thinking_cue": "Take your time and think this through before answering.",
+  "setup_note": "Turn on extended thinking, and web search if you want the model to research, before pasting."
+}

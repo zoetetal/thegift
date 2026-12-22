@@ -1,0 +1,7 @@
+{
+  "_comment": "Any model, no vendor-specific wording.",
+  "subscription": "AI subscription",
+  "cost_unit": "tokens",
+  "thinking_cue": "Take your time and think this through before answering.",
+  "setup_note": "If your model has a reasoning or thinking mode, turn it on before pasting."
+}

@@ -1,0 +1,7 @@
+{
+  "_comment": "ChatGPT: no prompt keyword; the model picker's Thinking mode sets reasoning.",
+  "subscription": "ChatGPT subscription",
+  "cost_unit": "tokens",
+  "thinking_cue": "Take your time and think this through before answering.",
+  "setup_note": "Pick Thinking in the model picker before pasting."
+}

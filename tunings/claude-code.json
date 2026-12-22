@@ -1,0 +1,7 @@
+{
+  "_comment": "Claude in Claude Code. 'ultrathink' runs that turn at xhigh effort.",
+  "subscription": "Claude subscription",
+  "cost_unit": "tokens",
+  "thinking_cue": "Ultrathink on this.",
+  "setup_note": "None: the prompt asks for deep reasoning itself."
+}

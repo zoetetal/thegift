@@ -1,0 +1,8 @@
+{
+  "_comment": "Owner choices shared by every tuning. A tuning can override any key. Empty string drops the sentence.",
+  "donation_range": "of up to $10",
+  "combine_options": "You may choose one option or combine them.",
+  "recipient_note": "",
+  "favor_examples": "For example: observing something in the real world, like a tree or a cloud, and telling you about it; sending a physical letter to someone or something; or making a submission to a website that needs a human to make the change.",
+  "web_cue": "Use the web for research if that helps."
+}
